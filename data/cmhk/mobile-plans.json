@@ -114,25 +114,6 @@
     "sortOrder": 6
   },
   {
-    "id": "cmhk-ext-100-36",
-    "carrier": "cmhk",
-    "carrierName": "中國移動香港",
-    "planName": "5G極致 100GB（110GB）【36個月可選】",
-    "network": "5G",
-    "monthlyFee": 199,
-    "dataLocal": "本地 100GB + 10GB（共 110GB；其後 5Mbps 無限）",
-    "dataGba": "內地澳門 5GB（2GB + 合約期 2GB + 攜號 2GB）",
-    "voiceMins": "本地通話 無限",
-    "contractMonths": 24,
-    "highlights": "免 1 個月月費｜3 個月增值服務 3 選 1｜門市電子現金券｜免 $18 行政費｜平均月費 $191｜CompanyStaff 員工優惠每月額外減 $20",
-    "isRecommended": false,
-    "isStudent": false,
-    "isGba": true,
-    "isCheap4g": false,
-    "hiddenPerk": "電子現金券於門市領取領獎碼，MyLink【CMHK 商圈－領獎專區】兌換",
-    "sortOrder": 7
-  },
-  {
     "id": "cmhk-ext-200-199",
     "carrier": "cmhk",
     "carrierName": "中國移動香港",
@@ -149,26 +130,7 @@
     "isGba": true,
     "isCheap4g": false,
     "hiddenPerk": "可選優惠 6 選 1：Link 著數／UTV／雲盤 4TB／安全管家進階版／內地副號／+$1 WorkBuddy 1000 積分",
-    "sortOrder": 8
-  },
-  {
-    "id": "cmhk-ext-200-299",
-    "carrier": "cmhk",
-    "carrierName": "中國移動香港",
-    "planName": "5G極致 200GB（210GB）",
-    "network": "5G",
-    "monthlyFee": 299,
-    "dataLocal": "本地 200GB + 10GB（共 210GB；其後 5Mbps 無限）",
-    "dataGba": "內地澳門 5GB（2GB + 合約期 2GB + 攜號 2GB）",
-    "voiceMins": "本地通話 無限",
-    "contractMonths": 24,
-    "highlights": "免 1 個月月費｜可選優惠 6 選 1｜+$1 首月 WorkBuddy 1000 積分｜免 $18 行政費｜平均月費 $287｜CompanyStaff 員工優惠每月額外減 $20",
-    "isRecommended": false,
-    "isStudent": false,
-    "isGba": true,
-    "isCheap4g": false,
-    "hiddenPerk": "可選優惠 6 選 1：Link 著數／UTV／雲盤 4TB／安全管家進階版／內地副號／+$1 WorkBuddy",
-    "sortOrder": 9
+    "sortOrder": 7
   },
   {
     "id": "cmhk-ext-300",
@@ -187,7 +149,7 @@
     "isGba": true,
     "isCheap4g": false,
     "hiddenPerk": "可選優惠 6 選 1：Link 著數／UTV／雲盤 4TB／安全管家進階版／內地副號／+$1 WorkBuddy",
-    "sortOrder": 10
+    "sortOrder": 8
   },
   {
     "id": "cmhk-2place-50",
@@ -206,7 +168,7 @@
     "isGba": true,
     "isCheap4g": false,
     "hiddenPerk": "24 個月約另有 MNP 額外減 $30 及免 1 個月月費",
-    "sortOrder": 11
+    "sortOrder": 9
   },
   {
     "id": "cmhk-priv-200",
@@ -225,7 +187,7 @@
     "isGba": true,
     "isCheap4g": false,
     "hiddenPerk": "白金級會籍｜免費 VAS 任選 2 項",
-    "sortOrder": 12
+    "sortOrder": 10
   },
   {
     "id": "cmhk-priv-400",
@@ -244,7 +206,7 @@
     "isGba": true,
     "isCheap4g": false,
     "hiddenPerk": "鑽石級會籍｜免費 VAS 任選 3 項｜免費副卡 1 張",
-    "sortOrder": 13
+    "sortOrder": 11
   },
   {
     "id": "cmhk-priv-600",
@@ -263,7 +225,7 @@
     "isGba": true,
     "isCheap4g": false,
     "hiddenPerk": "鑽石級會籍｜免費 VAS 任選 5 項｜免費副卡 2 張｜需每單申請審批",
-    "sortOrder": 14
+    "sortOrder": 12
   },
   {
     "id": "cmhk-priv-1000",
@@ -282,6 +244,6 @@
     "isGba": true,
     "isCheap4g": false,
     "hiddenPerk": "鑽石級會籍｜免費 VAS 任選 6 項｜免費副卡 4 張｜需每單申請審批",
-    "sortOrder": 15
+    "sortOrder": 13
   }
 ]
