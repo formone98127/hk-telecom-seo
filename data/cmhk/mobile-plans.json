@@ -16,7 +16,7 @@
     "isGba": true,
     "isCheap4g": false,
     "hiddenPerk": "攜號或儲值卡上台額外 30GB/月（共 60GB）｜送「移動安全管家 - 基礎版」",
-    "sortOrder": 0
+    "sortOrder": 1
   },
   {
     "id": "cmhk-5g-50",
@@ -35,7 +35,26 @@
     "isGba": true,
     "isCheap4g": false,
     "hiddenPerk": "送 20,000 MyLink 積分（可兌換 $200 繳費券）｜另有含購機優惠版本，購機券 $1,200",
-    "sortOrder": 1
+    "sortOrder": 2
+  },
+  {
+    "id": "cmhk-slash-50-youth",
+    "carrier": "cmhk",
+    "carrierName": "中國移動香港",
+    "planName": "5G Slash 50GB（青年／學生）",
+    "network": "5G",
+    "monthlyFee": 138,
+    "dataLocal": "本地 50GB（攜號上台 +50GB，共 100GB；其後 5Mbps 無限）",
+    "dataGba": "內地澳門 6GB（4GB + 額外 2GB）",
+    "voiceMins": "本地通話 無限 + 中國內地通話組合 100 分鐘",
+    "contractMonths": 24,
+    "highlights": "只限攜號轉台（MNP）｜18–29 歲本人或家長代 6–17 歲子女登記｜免 1 個月月費｜豁免每月 $18 行政費｜平均月費 $124",
+    "isRecommended": false,
+    "isStudent": true,
+    "isGba": true,
+    "isCheap4g": false,
+    "hiddenPerk": "送 20,000 MyLink 積分（$200 繳費券）｜送任用社交及娛樂數據組合（$38/月）｜送 $600 5G 手機獎賞｜送移動安全管家（基礎版）",
+    "sortOrder": 3
   },
   {
     "id": "cmhk-5g-100",
@@ -54,7 +73,7 @@
     "isGba": true,
     "isCheap4g": false,
     "hiddenPerk": "送 20,000 MyLink 積分（可兌換 $200 繳費券）｜另有含購機優惠版本，購機券 $2,400",
-    "sortOrder": 2
+    "sortOrder": 4
   },
   {
     "id": "cmhk-5g-200",
@@ -73,7 +92,7 @@
     "isGba": true,
     "isCheap4g": false,
     "hiddenPerk": "送 20,000 MyLink 積分（可兌換 $200 繳費券）｜另有含購機優惠版本，購機券 $2,400",
-    "sortOrder": 3
+    "sortOrder": 5
   },
   {
     "id": "cmhk-5g-300",
@@ -92,7 +111,7 @@
     "isGba": true,
     "isCheap4g": false,
     "hiddenPerk": "送 20,000 MyLink 積分（可兌換 $200 繳費券）｜另有含購機優惠版本，購機券 $4,800",
-    "sortOrder": 4
+    "sortOrder": 6
   },
   {
     "id": "cmhk-5g-2place-50",
@@ -111,7 +130,7 @@
     "isGba": true,
     "isCheap4g": false,
     "hiddenPerk": "24 個月約另有 MNP 額外減 $30 及免 1 個月月費優惠",
-    "sortOrder": 5
+    "sortOrder": 7
   },
   {
     "id": "cmhk-priv-200",
@@ -130,7 +149,7 @@
     "isGba": true,
     "isCheap4g": false,
     "hiddenPerk": "白金級會籍｜免費 VAS 任選 2 項",
-    "sortOrder": 6
+    "sortOrder": 8
   },
   {
     "id": "cmhk-priv-400",
@@ -149,7 +168,7 @@
     "isGba": true,
     "isCheap4g": false,
     "hiddenPerk": "鑽石級會籍｜免費 VAS 任選 3 項｜免費副卡 1 張",
-    "sortOrder": 7
+    "sortOrder": 9
   },
   {
     "id": "cmhk-priv-600",
@@ -168,7 +187,7 @@
     "isGba": true,
     "isCheap4g": false,
     "hiddenPerk": "鑽石級會籍｜免費 VAS 任選 5 項｜免費副卡 2 張｜需每單申請審批",
-    "sortOrder": 8
+    "sortOrder": 10
   },
   {
     "id": "cmhk-priv-1000",
@@ -187,6 +206,6 @@
     "isGba": true,
     "isCheap4g": false,
     "hiddenPerk": "鑽石級會籍｜免費 VAS 任選 6 項｜免費副卡 4 張｜需每單申請審批",
-    "sortOrder": 9
+    "sortOrder": 11
   }
 ]
