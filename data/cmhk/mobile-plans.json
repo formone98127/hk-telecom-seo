@@ -1,21 +1,21 @@
 [
   {
-    "id": "cmhk-5g-30",
+    "id": "cmhk-slash-30",
     "carrier": "cmhk",
     "carrierName": "中國移動香港",
-    "planName": "5G 30GB",
+    "planName": "5G Slash 30GB",
     "network": "5G",
     "monthlyFee": 98,
-    "dataLocal": "本地 20GB + 10GB",
+    "dataLocal": "本地 30GB（攜號或儲值卡上台額外 +30GB，共 60GB；其後 1Mbps 無限）",
     "dataGba": "內地澳門 2GB",
     "voiceMins": "本地通話 無限",
     "contractMonths": 24,
-    "highlights": "只限攜號轉台（MNP）｜限時優惠價（原 $498）｜至 2026/12/31",
+    "highlights": "只限攜號轉台（MNP）｜送任用社交及娛樂數據組合（價值 $38/月）｜送中國內地通話組合 50 分鐘｜免 1 個月月費｜豁免每月 $18 行政費",
     "isRecommended": true,
     "isStudent": false,
     "isGba": true,
     "isCheap4g": false,
-    "hiddenPerk": "Offer 399865／399864｜主合約 394985",
+    "hiddenPerk": "攜號或儲值卡上台額外 30GB/月（共 60GB）｜送「移動安全管家 - 基礎版」",
     "sortOrder": 0
   },
   {
